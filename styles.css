@@ -15,9 +15,13 @@ body {
   height: 100%;
 }
 
+body {
+  display: grid;
+  grid-template: 200px 1fr / 350px 1fr;
+}
+
 .sidebar {
-  width: 350px;
-  height: 100%;
+  grid-area: 1 / 1 / -1 / 2;
 }
 
 .logo {
@@ -28,4 +32,12 @@ body {
 .icon {
   width: 28px;
   fill: var(--svg-color)
+}
+
+.header {
+  grid-area: 1 / 2 / 2 / -1;
+}
+
+.main-content {
+  grid-area: 2 / 2 / -1 / -1;
 }
