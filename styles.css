@@ -6,10 +6,16 @@
 }
 
 :root {
-  --svg-color: black;
-  --clr-blue: rgb(24, 146, 211);
-  --clr-gold: rgb(239, 180, 40);
-  --clr-gray: rgb(225, 232, 240);
+  --primary-color: rgb(24, 146, 211);
+  --secondary-color: rgb(225, 232, 240);
+  --primary-accent-color: rgb(255, 255, 255);
+  --secondary-accent-color: rgb(0, 0, 0);
+  --extra-color: rgb(239, 180, 40);
+}
+
+.header svg,
+.main-content svg {
+  fill: var(--secondary-accent-color);
 }
 
 html,
@@ -24,13 +30,14 @@ body {
 }
 
 .sidebar {
-  background-color: var(--clr-blue);
+  background-color: var(--primary-color);
+  color: var(--primary-accent-color);
   grid-area: 1 / 1 / -1 / 2;
 }
 
 .logo {
   width: 56.6px;
-  fill: var(--svg-color);
+  fill: var(--primary-accent-color);
 }
 
 .icon {
@@ -55,6 +62,6 @@ body {
 }
 
 .main-content {
-  background-color: var(--clr-gray);
+  background-color: var(--secondary-color);
   grid-area: 2 / 2 / -1 / -1;
 }
