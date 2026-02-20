@@ -7,6 +7,9 @@
 
 :root {
   --svg-color: black;
+  --clr-blue: rgb(24, 146, 211);
+  --clr-gold: rgb(239, 180, 40);
+  --clr-gray: rgb(225, 232, 240);
 }
 
 html,
@@ -21,6 +24,7 @@ body {
 }
 
 .sidebar {
+  background-color: var(--clr-blue);
   grid-area: 1 / 1 / -1 / 2;
 }
 
@@ -51,5 +55,6 @@ body {
 }
 
 .main-content {
+  background-color: var(--clr-gray);
   grid-area: 2 / 2 / -1 / -1;
 }
