@@ -2,8 +2,11 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  /* outline: 0.1px solid gray; */
   font-family: roboto;
+}
+
+.header * {
+  outline: 0.1px solid gray;
 }
 
 :root {
@@ -100,11 +103,10 @@ body {
 
 .header-top {
   display: grid;
-  grid-template-columns: 2fr min-content;
+  grid-template-columns: 1fr 500px;
 }
 
 .search-bar-holder {
-  padding-right: 15%;
   display: grid;
   align-items: center;
   grid-template-columns: min-content 1fr;
@@ -112,7 +114,7 @@ body {
 }
 
 #search-bar {
-  height: var(--icon-size);
+  height: 30px;
   background-color: var(--secondary-color);
   border: none;
   border-radius: 100vw;
@@ -124,8 +126,8 @@ body {
   font-size: 1.2rem;
   font-weight: 500;
   align-items: center;
-  justify-content: right;
-  padding-right: 50%;
+  justify-content: center;
+  /* padding-right: 100px; */
   gap: 30px;
 }
 
