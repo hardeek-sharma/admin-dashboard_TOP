@@ -43,7 +43,7 @@ body {
   color: var(--primary-accent-color);
   grid-area: 1 / 1 / -1 / 2;
   display: grid;
-  grid-template-rows: min-content 40px max-content 40px max-content;
+  grid-template-rows: min-content 40px max-content 60px max-content;
   padding: var(--icon-padding);
 }
 
