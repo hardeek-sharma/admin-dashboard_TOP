@@ -3,6 +3,7 @@
   margin: 0;
   padding: 0;
   outline: 0.1px solid gray;
+  font-family: roboto;
 }
 
 :root {
@@ -11,6 +12,14 @@
   --secondary-color: rgb(225, 232, 240);
   --secondary-accent-color: rgb(0, 0, 0);
   --extra-color: rgb(239, 180, 40);
+
+  --sidebar-padding: 15px;
+  --logo-size: 54px;
+  --logo-gap: 10px;
+  --icon-size: 26px;
+  --icon-padding: calc(calc(var(--logo-size) - var(--icon-size)) / 2);
+  --icon-gap: calc(var(--icon-padding) + var(--logo-gap));
+  
 }
 
 .header svg,
@@ -35,15 +44,29 @@ body {
   grid-area: 1 / 1 / -1 / 2;
   display: grid;
   grid-template-rows: min-content 40px max-content 40px max-content;
+  padding: var(--icon-padding);
 }
 
 .logo-holder {
   grid-row: 1 / 2;
+  display: grid;
+  grid-template-columns: min-content max-content;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: 500;
+  gap: var(--logo-gap);
 }
 
 .logo {
-  width: 56.6px;
+  width: var(--logo-size);
   fill: var(--primary-accent-color);
+}
+
+.main-icons,
+.extra-icons {
+  font-size: 1.2rem;
+  display: grid;
+  gap: var(--icon-gap);
 }
 
 .main-icons {
@@ -54,8 +77,17 @@ body {
   grid-row: 5 / 6;
 }
 
+.icon-holder {
+  display: grid;
+  grid-template-columns: min-content max-content;
+  align-items: center;
+  font-weight: 500;
+  padding-left: var(--icon-padding);
+  gap: var(--icon-gap);
+}
+
 .icon {
-  width: 28px;
+  width: var(--icon-size);
   fill: var(--primary-accent-color)
 }
 
