@@ -95,15 +95,16 @@ body {
   grid-area: 1 / 2 / 2 / -1;
   display: grid;
   grid-template-rows: 80px 1fr;
+  padding-left: 44px;
 }
 
 .header-top {
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: 2fr min-content;
 }
 
 .search-bar-holder {
-  padding: 0 10% 0 34px;
+  padding-right: 15%;
   display: grid;
   align-items: center;
   grid-template-columns: min-content 1fr;
@@ -115,6 +116,27 @@ body {
   background-color: var(--secondary-color);
   border: none;
   border-radius: 100vw;
+}
+
+.account-links {
+  display: grid;
+  grid-template-columns: min-content min-content max-content;
+  font-size: 1.2rem;
+  font-weight: 500;
+  align-items: center;
+  justify-content: right;
+  padding-right: 50%;
+  gap: 30px;
+}
+
+.profile-pic.top {
+  border: 3px solid black;
+  width: 50px;
+  aspect-ratio: 1 / 1;
+  border-radius: 100vw;
+  display: grid;
+  align-items: center;
+  justify-content: center;
 }
 
 .header-bottom {
