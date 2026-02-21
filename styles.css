@@ -2,7 +2,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  outline: 0.1px solid gray;
+  /* outline: 0.1px solid gray; */
   font-family: roboto;
 }
 
@@ -100,6 +100,21 @@ body {
 .header-top {
   display: grid;
   grid-template-columns: 2fr 1fr;
+}
+
+.search-bar-holder {
+  padding: 0 10% 0 34px;
+  display: grid;
+  align-items: center;
+  grid-template-columns: min-content 1fr;
+  gap: 15px;
+}
+
+#search-bar {
+  height: var(--icon-size);
+  background-color: var(--secondary-color);
+  border: none;
+  border-radius: 100vw;
 }
 
 .header-bottom {
