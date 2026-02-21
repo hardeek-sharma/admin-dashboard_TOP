@@ -33,11 +33,25 @@ body {
   background-color: var(--primary-color);
   color: var(--primary-accent-color);
   grid-area: 1 / 1 / -1 / 2;
+  display: grid;
+  grid-template-rows: min-content 40px max-content 40px max-content;
+}
+
+.logo-holder {
+  grid-row: 1 / 2;
 }
 
 .logo {
   width: 56.6px;
   fill: var(--primary-accent-color);
+}
+
+.main-icons {
+  grid-row: 3 / 4;
+}
+
+.extra-icons {
+  grid-row: 5 / 6;
 }
 
 .icon {
