@@ -5,9 +5,9 @@
   font-family: roboto;
 }
 
-.header * {
-  /* outline: 0.1px solid gray; */
-}
+/* .main-content * {
+  outline: 0.1px solid gray;
+} */
 
 :root {
   --primary-color: rgb(24, 146, 211);
@@ -199,4 +199,46 @@ body {
 .main-content {
   background-color: var(--secondary-color);
   grid-area: 2 / 2 / -1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  grid-template-rows: 1fr 1fr;
+  gap: 24px;
+  padding: 36px 30px 60px 24px;
+}
+
+.projects.section {
+  grid-area: 1 / 1 / -1 / 2;
+  display: grid;
+  grid-template-rows: min-content 1fr;
+  gap: 14px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.card-holder {
+  display: grid;
+  grid-template: 1fr 1fr 1fr / 1fr 1fr;
+  gap: 27px;
+}
+
+.card {
+  background-color: var(--primary-accent-color);
+  background: linear-gradient(to right, var(--extra-color) 10px, white 10px);
+  border-radius: 22px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: 90%;
+  padding-bottom: 40px;
+}
+
+.card-icons {
+  justify-self: flex-end;
+  align-self: flex-end;
+  display: grid;
+  grid-template-columns: repeat(3, min-content);
+  gap: 30px;
 }
