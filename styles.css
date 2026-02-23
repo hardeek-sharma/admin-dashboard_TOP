@@ -177,6 +177,25 @@ body {
   font-size: 2rem;
 }
 
+.button-holder {
+  display: grid;
+  grid-template-columns: repeat(3, min-content);
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.button-holder button {
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 100vw;
+  width: 120px;
+  height: 45px;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+}
+
 .main-content {
   background-color: var(--secondary-color);
   grid-area: 2 / 2 / -1 / -1;
